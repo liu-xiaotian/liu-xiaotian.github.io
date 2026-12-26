@@ -1,8 +1,8 @@
-+++
-date = '2026-01-29T12:27:19+08:00'
-draft = false
-title = 'My First Post'
-+++
+---
+title: 'My First Post'
+date: 2026-01-29T12:27:19+08:00
+draft: false
+---
 
 ### 教程：
 

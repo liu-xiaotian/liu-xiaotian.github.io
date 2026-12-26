@@ -1,9 +1,8 @@
-+++
-date = '2026-04-19T14:37:46+08:00'
-draft = false
-title = 'Steam 2FA'
-
-+++
+---
+title: 'Steam 2FA'
+date: 2026-04-19T14:37:46+08:00
+draft: false
+---
 
 Steam 2FA密钥的获取过程
 

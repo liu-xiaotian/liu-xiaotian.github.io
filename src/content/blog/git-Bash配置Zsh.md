@@ -1,9 +1,8 @@
-+++
-date = '2026-02-03T23:00:58+08:00'
-draft = false
-title = 'Git Bash配置Zsh'
-
-+++
+---
+title: 'Git Bash配置Zsh'
+date: 2026-02-03T23:00:58+08:00
+draft: false
+---
 
 # Windows安装 Zsh 终端
 

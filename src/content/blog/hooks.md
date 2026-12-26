@@ -1,9 +1,8 @@
-+++
-date = '2026-02-06T22:32:13+08:00'
-draft = false
-title = 'Hooks'
-
-+++
+---
+title: 'Hooks'
+date: 2026-02-06T22:32:13+08:00
+draft: false
+---
 
 
 

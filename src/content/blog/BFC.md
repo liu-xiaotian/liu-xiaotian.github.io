@@ -1,8 +1,8 @@
-+++
-date = '2026-04-15T14:04:49+08:00'
-draft = false
-title = 'BFC'
-+++
+---
+title: 'BFC'
+date: 2026-04-15T14:04:49+08:00
+draft: false
+---
 
 `BFC`（Block Formatting Context）直译为 “块级格式化上下文”，它是页面上的一个隔离的独立容器 
 
