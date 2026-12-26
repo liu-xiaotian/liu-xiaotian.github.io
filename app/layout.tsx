@@ -20,14 +20,14 @@ export default function RootLayout({
   return (
     <html lang="zh-CN">
       <body>
-        <header>
-          <nav>
+        <header className='site-header'>
+          <nav className='site-nav'>
             <Link href="/">首页</Link>
             <Link href="/posts/">文章</Link>
             <Link href="/about/">关于</Link>
           </nav>
         </header>
-        <main>{children}</main>
+        <main className='site-main'>{children}</main>
       </body>
     </html>
   )
