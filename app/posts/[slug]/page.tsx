@@ -43,14 +43,14 @@ export default async function PostPage({
   const html = await renderMarkdown(post.content)
 
   return (
-    <article>
+    <article className='post'>
       <h1>{post.title}</h1>
 
       <time>{formatPostDate(post.date)}</time>
 
       <hr />
 
-      <div dangerouslySetInnerHTML={{ __html: html }} />
+      <div className='post-content' dangerouslySetInnerHTML={{ __html: html }} />
     </article>
   )
 }
