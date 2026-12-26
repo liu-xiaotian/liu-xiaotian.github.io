@@ -1,8 +1,8 @@
-+++
-date = '2026-01-31T22:35:33+08:00'
-draft = true
-title = 'React 原理篇'
-+++
+---
+title: 'React 原理篇'
+date: 2026-01-31T22:35:33+08:00
+draft: true
+---
 
 ## Babel
 

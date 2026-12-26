@@ -1,43 +1,26 @@
-# Astro Starter Kit: Minimal
+# xiaotian's Blog
 
-```sh
-pnpm create astro@latest -- --template minimal
+基于 Next.js 的静态博客，部署在 GitHub Pages。
+
+## 命令
+
+| Command | Action |
+| :-- | :-- |
+| `pnpm install` | 安装依赖 |
+| `pnpm dev` | 启动开发服务器，默认 `http://localhost:3000` |
+| `pnpm build` | 构建静态站点到 `./out/` |
+| `pnpm preview` | 预览静态构建结果 |
+
+## 内容
+
+文章放在 `src/content/blog/`，使用 YAML frontmatter：
+
+```yaml
+---
+title: "文章标题"
+date: 2026-03-29T12:00:00+08:00
+draft: false
+---
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `pnpm install`             | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+`draft: true` 的文章不会出现在站点中。文章 URL 使用文件名，例如 `hooks.md` 对应 `/posts/hooks/`。
